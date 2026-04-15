@@ -1,0 +1,398 @@
+version: "3.9"
+
+# AutonomousClaim — MVP Docker Compose
+# Mac Apple Silicon optimised — ~10GB RAM total
+# Single command: docker compose up --build -d
+# Kafka KRaft mode (no ZooKeeper)
+
+x-common-env: &common-env
+  POSTGRES_URL: postgresql://ac_user:ac_pass@postgres:5432/autonomous_claim
+  REDIS_URL: redis://redis:6379
+  KAFKA_BOOTSTRAP: kafka:9092
+  MINIO_ENDPOINT: http://minio:9000
+  MINIO_ACCESS_KEY: admin
+  MINIO_SECRET_KEY: password123
+  QDRANT_URL: http://qdrant:6333
+  LLM_GATEWAY_URL: http://llm-gateway:8210
+  GROQ_API_KEY: ${GROQ_API_KEY:-}
+  GROQ_MODEL: ${GROQ_MODEL:-llama-3.1-8b-instant}
+  JWT_SECRET: ${JWT_SECRET:-dev-secret-change-in-prod}
+
+x-agent-base: &agent-base
+  restart: unless-stopped
+  depends_on:
+    postgres: { condition: service_healthy }
+    redis:    { condition: service_healthy }
+    kafka:    { condition: service_healthy }
+    kafka-init: { condition: service_completed_successfully }
+  environment: *common-env
+
+# ─────────────────────────────────────────────
+# INFRASTRUCTURE
+# ─────────────────────────────────────────────
+services:
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: ac_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ac_user
+      POSTGRES_PASSWORD: ac_pass
+      POSTGRES_DB: autonomous_claim
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./infra/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ac_user -d autonomous_claim"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    mem_limit: 512m
+
+  redis:
+    image: redis:7-alpine
+    container_name: ac_redis
+    restart: unless-stopped
+    command: redis-server --maxmemory 256mb --maxmemory-policy allkeys-lru
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 8s
+      timeout: 3s
+      retries: 5
+    mem_limit: 384m
+
+  kafka:
+    image: confluentinc/cp-kafka:7.6.0
+    container_name: ac_kafka
+    restart: unless-stopped
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092,CONTROLLER://0.0.0.0:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+      KAFKA_NUM_PARTITIONS: 2
+      KAFKA_LOG_RETENTION_HOURS: 24
+      KAFKA_LOG_SEGMENT_BYTES: 52428800
+      KAFKA_HEAP_OPTS: "-Xmx512m -Xms256m"
+      CLUSTER_ID: "MkU3OEVBNTcwNTJENDM2Qk"
+    ports:
+      - "9092:9092"
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+    healthcheck:
+      test: ["CMD-SHELL", "kafka-topics --bootstrap-server localhost:9092 --list 2>/dev/null || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 12
+      start_period: 45s
+    mem_limit: 768m
+
+  kafka-init:
+    image: confluentinc/cp-kafka:7.6.0
+    container_name: ac_kafka_init
+    depends_on:
+      kafka: { condition: service_healthy }
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.submitted --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.document.processing.requested --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.document.processed --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.policy.evaluation.requested --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.policy.evaluated --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.fraud.scoring.requested --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.fraud.scored --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.decision.requested --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.decision.made --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.payment.processing.requested --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.payment.processed --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.events.all --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.document.ocr.extracted --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.parsed --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claim.audit.complete --partitions 2 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic claims.need_info --partitions 1 --replication-factor 1
+        kafka-topics --bootstrap-server kafka:9092 --create --if-not-exists --topic notifications.push --partitions 1 --replication-factor 1
+        echo "✅ All Kafka topics created."
+    mem_limit: 256m
+
+  minio:
+    image: minio/minio:RELEASE.2024-01-16T16-07-38Z
+    container_name: ac_minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: admin
+      MINIO_ROOT_PASSWORD: password123
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    mem_limit: 384m
+
+  qdrant:
+    image: qdrant/qdrant:v1.8.3
+    container_name: ac_qdrant
+    restart: unless-stopped
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:6333/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    mem_limit: 384m
+
+# ─────────────────────────────────────────────
+# AGENTS
+# ─────────────────────────────────────────────
+
+  claim-agent:
+    <<: *agent-base
+    build:
+      context: ./backend
+      dockerfile: agents/claim_agent/Dockerfile
+    container_name: ac_claim_agent
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8100"
+    ports:
+      - "8100:8100"
+    mem_limit: 512m
+
+  document-agent:
+    <<: *agent-base
+    build:
+      context: ./backend
+      dockerfile: agents/document_agent/Dockerfile
+    container_name: ac_document_agent
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8101"
+    ports:
+      - "8101:8101"
+    mem_limit: 768m
+
+  policy-agent:
+    <<: *agent-base
+    build:
+      context: ./backend
+      dockerfile: agents/policy_agent/Dockerfile
+    container_name: ac_policy_agent
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8102"
+      POLICY_TIER: "1"
+    ports:
+      - "8102:8102"
+    mem_limit: 512m
+
+  fraud-agent:
+    <<: *agent-base
+    build:
+      context: ./backend
+      dockerfile: agents/fraud_agent/Dockerfile
+    container_name: ac_fraud_agent
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8103"
+      MODEL_DIR: /app/models
+    ports:
+      - "8103:8103"
+    volumes:
+      - ./backend/models:/app/models:ro
+    mem_limit: 768m
+
+  decision-agent:
+    <<: *agent-base
+    build:
+      context: ./backend
+      dockerfile: agents/decision_agent/Dockerfile
+    container_name: ac_decision_agent
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8104"
+    ports:
+      - "8104:8104"
+    mem_limit: 384m
+
+  payment-agent:
+    <<: *agent-base
+    build:
+      context: ./backend
+      dockerfile: agents/payment_agent/Dockerfile
+    container_name: ac_payment_agent
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8105"
+    ports:
+      - "8105:8105"
+    mem_limit: 256m
+
+# ─────────────────────────────────────────────
+# SERVICES
+# ─────────────────────────────────────────────
+
+  llm-gateway:
+    restart: unless-stopped
+    build:
+      context: ./backend
+      dockerfile: services/llm_gateway/Dockerfile
+    container_name: ac_llm_gateway
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8210"
+    ports:
+      - "8210:8210"
+    depends_on:
+      redis: { condition: service_healthy }
+    mem_limit: 256m
+
+  state-tracker:
+    restart: unless-stopped
+    build:
+      context: ./backend
+      dockerfile: services/state_tracker/Dockerfile
+    container_name: ac_state_tracker
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8200"
+    ports:
+      - "8200:8200"
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis:    { condition: service_healthy }
+      kafka:    { condition: service_healthy }
+      kafka-init: { condition: service_completed_successfully }
+    mem_limit: 384m
+
+  notification-service:
+    restart: unless-stopped
+    build:
+      context: ./backend
+      dockerfile: services/notification_service/Dockerfile
+    container_name: ac_notification_service
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8201"
+    ports:
+      - "8201:8201"
+    depends_on:
+      postgres: { condition: service_healthy }
+      kafka:    { condition: service_healthy }
+      kafka-init: { condition: service_completed_successfully }
+    mem_limit: 256m
+
+# ─────────────────────────────────────────────
+# BFF LAYER
+# ─────────────────────────────────────────────
+
+  bff-patient:
+    restart: unless-stopped
+    build:
+      context: ./backend
+      dockerfile: bff/patient/Dockerfile
+    container_name: ac_bff_patient
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8300"
+    ports:
+      - "8300:8300"
+    depends_on:
+      postgres:      { condition: service_healthy }
+      redis:         { condition: service_healthy }
+      kafka:         { condition: service_healthy }
+      kafka-init:    { condition: service_completed_successfully }
+      state-tracker: { condition: service_started }
+    mem_limit: 512m
+
+  bff-hospital:
+    restart: unless-stopped
+    build:
+      context: ./backend
+      dockerfile: bff/hospital/Dockerfile
+    container_name: ac_bff_hospital
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8301"
+      CLAIM_AGENT_URL: http://claim-agent:8100
+    ports:
+      - "8301:8301"
+    depends_on:
+      postgres:      { condition: service_healthy }
+      redis:         { condition: service_healthy }
+      kafka:         { condition: service_healthy }
+      kafka-init:    { condition: service_completed_successfully }
+      claim-agent:   { condition: service_started }
+      state-tracker: { condition: service_started }
+    mem_limit: 512m
+
+  bff-admin:
+    restart: unless-stopped
+    build:
+      context: ./backend
+      dockerfile: bff/admin/Dockerfile
+    container_name: ac_bff_admin
+    environment:
+      <<: *common-env
+      SERVICE_PORT: "8302"
+    ports:
+      - "8302:8302"
+    depends_on:
+      postgres:      { condition: service_healthy }
+      redis:         { condition: service_healthy }
+      kafka:         { condition: service_healthy }
+      kafka-init:    { condition: service_completed_successfully }
+      state-tracker: { condition: service_started }
+    mem_limit: 512m
+
+# ─────────────────────────────────────────────
+# OBSERVABILITY (optional profile)
+# ─────────────────────────────────────────────
+
+  kafka-ui:
+    image: provectuslabs/kafka-ui:latest
+    container_name: ac_kafka_ui
+    restart: unless-stopped
+    environment:
+      KAFKA_CLUSTERS_0_NAME: local
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
+    ports:
+      - "8080:8080"
+    depends_on:
+      - kafka
+    mem_limit: 256m
+    profiles:
+      - observability
+
+volumes:
+  pg_data:
+  kafka_data:
+  minio_data:
+  qdrant_data:
+
+networks:
+  default:
+    name: ac_network

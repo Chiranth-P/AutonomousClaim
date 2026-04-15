@@ -1,0 +1,238 @@
+AUTONOMOUSCLAIM HEALTH INSURANCE — PREMIUM PLAN
+Policy Document Version: 2024-PREMIUM-v3
+Sum Insured: INR 10,00,000
+Plan Code: AC-PREMIUM-1000
+Effective Date: 01-January-2024
+Regulator: Insurance Regulatory and Development Authority of India (IRDAI)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: DEFINITIONS]
+[CLAUSE_ID: DEF_1.0]
+[CATEGORY: definitions]
+[PLAN: premium]
+SECTION 1 — DEFINITIONS AND INTERPRETATIONS
+
+[CLAUSE_ID: DEF_1.1]
+[CATEGORY: definitions]
+[PLAN: premium]
+1.1 Insured Person: The policyholder and all dependents listed in the policy schedule. Premium plan allows coverage for self, spouse, up to 4 children (up to age 25), parents, and parents-in-law under a single family floater.
+
+[CLAUSE_ID: DEF_1.2]
+[CATEGORY: definitions]
+[PLAN: premium]
+1.2 Sum Insured: INR 10,00,000 (Ten Lakhs) per policy year on a floater basis for all covered family members. The total claims from all insured members combined cannot exceed INR 10,00,000 in a single policy year.
+
+[CLAUSE_ID: DEF_1.3]
+[CATEGORY: definitions]
+[PLAN: premium]
+1.3 Super Top-up: Premium plan includes automatic super top-up of INR 5,00,000 activated when claims exceed INR 10,00,000 in a policy year. Maximum total cover including super top-up: INR 15,00,000.
+
+[CLAUSE_ID: DEF_1.4]
+[CATEGORY: definitions]
+[PLAN: premium]
+1.4 Global Coverage: Premium plan provides worldwide emergency coverage for up to 60 days per trip outside India. International claims are reimbursed in INR at the exchange rate on date of discharge.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: COVERAGE]
+[CLAUSE_ID: COV_2.0]
+[CATEGORY: coverage]
+[PLAN: premium]
+SECTION 2 — SCOPE OF COVERAGE (PREMIUM PLAN)
+
+[CLAUSE_ID: COV_2.1]
+[CATEGORY: coverage]
+[PLAN: premium]
+2.1 Inpatient Hospitalization: All medically necessary inpatient treatment covered up to INR 10,00,000 per policy year. No room rent sub-limit — any room category including private suites is covered at actuals. Premium plan provides zero co-payment for all insured persons regardless of age.
+
+[CLAUSE_ID: COV_2.2]
+[CATEGORY: coverage]
+[PLAN: premium]
+2.2 Room Rent: No sub-limit. All room categories including single private room, deluxe room, and suite are covered at actual charges. ICU charges covered at actuals with no daily cap.
+
+[CLAUSE_ID: COV_2.3]
+[CATEGORY: coverage]
+[PLAN: premium]
+2.3 Pre-Hospitalization: 60 days pre-hospitalization expenses covered (vs 30 days in Basic Plan).
+
+[CLAUSE_ID: COV_2.4]
+[CATEGORY: coverage]
+[PLAN: premium]
+2.4 Post-Hospitalization: 90 days post-hospitalization expenses covered (vs 60 days in Basic Plan).
+
+[CLAUSE_ID: COV_2.5]
+[CATEGORY: coverage]
+[PLAN: premium]
+2.5 OPD Coverage: Premium plan includes OPD coverage up to INR 10,000 per year for consultations, diagnostics, and pharmacy at network providers. This is unique to the Premium Plan — Basic Plan excludes OPD.
+
+[CLAUSE_ID: COV_2.6]
+[CATEGORY: coverage]
+[PLAN: premium]
+2.6 Mental Health Coverage: Psychiatric hospitalization and mental health treatment covered up to INR 50,000 per year including inpatient psychiatric care, counselling sessions (up to 10 per year), and medications during hospitalization.
+
+[CLAUSE_ID: COV_2.7]
+[CATEGORY: coverage]
+[PLAN: premium]
+2.7 Annual Health Check-up: One comprehensive health check-up per insured adult per year at network diagnostic centres. Package includes blood tests, urine analysis, ECG, chest X-ray, and physician consultation.
+
+[CLAUSE_ID: COV_2.8]
+[CATEGORY: coverage]
+[PLAN: premium]
+2.8 Second Opinion: Premium plan covers one specialist second opinion per hospitalization event, including telemedicine consultations with empanelled specialists.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: SUM_INSURED]
+[CLAUSE_ID: SUM_3.0]
+[CATEGORY: limits]
+[PLAN: premium]
+SECTION 3 — SUM INSURED AND LIMITS
+
+[CLAUSE_ID: SUM_3.1]
+[CATEGORY: limits]
+[PLAN: premium]
+3.1 Annual Sum Insured: INR 10,00,000 (Ten Lakhs) on family floater basis. Individual claims can be up to the full INR 10,00,000 for a single insured member.
+
+[CLAUSE_ID: SUM_3.2]
+[CATEGORY: limits]
+[PLAN: premium]
+3.2 No-Claim Bonus: 20% increase per claim-free year, maximum 100% of original sum insured. Maximum NCB sum insured: INR 20,00,000. NCB is partially forfeited (50%) on first claim and fully forfeited on second consecutive claim.
+
+[CLAUSE_ID: SUM_3.3]
+[CATEGORY: limits]
+[PLAN: premium]
+3.3 Unlimited Restore: Sum insured restored unlimited number of times during the policy year for unrelated illnesses (vs one-time restore in Basic Plan). Each restore provides 100% of original sum insured.
+
+[CLAUSE_ID: SUM_3.4]
+[CATEGORY: limits]
+[PLAN: premium]
+3.4 Super Top-up Activation: When cumulative claims in a policy year exceed INR 10,00,000, the super top-up of INR 5,00,000 automatically activates. No separate deductible applies for super top-up activation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: PROCEDURES]
+[CLAUSE_ID: PROC_4.0]
+[CATEGORY: procedures]
+[PLAN: premium]
+SECTION 4 — COVERED PROCEDURES (PREMIUM PLAN)
+
+[CLAUSE_ID: PROC_4.1]
+[CATEGORY: procedures]
+[PLAN: premium]
+4.1 General Surgery (GEN001, GEN002): Covered at actuals up to sum insured. No procedure-specific sub-limit for general surgery under Premium Plan. Includes appendectomy, hernia repair, bowel resection, and all acute general surgical interventions.
+
+[CLAUSE_ID: PROC_4.2]
+[CATEGORY: procedures]
+[PLAN: premium]
+4.2 Cardiac Procedures (CAR001): Full cardiac coverage including angiography, angioplasty, CABG (bypass surgery), valve replacement, cardiac catheterization, pacemaker implantation, and electrophysiology studies. Covered at actuals up to INR 9,00,000. No waiting period for accidental cardiac events.
+
+[CLAUSE_ID: PROC_4.3]
+[CATEGORY: procedures]
+[PLAN: premium]
+4.3 Orthopedic Procedures (ORT001, ORT002): Fracture treatment, joint replacement (hip, knee, shoulder), spinal surgery, ligament reconstruction, and bone grafting. ORT001 covered up to INR 4,00,000. ORT002 (joint replacement) covered up to INR 4,80,000 with no specific disease waiting period under Premium Plan.
+
+[CLAUSE_ID: PROC_4.4]
+[CATEGORY: procedures]
+[PLAN: premium]
+4.4 Cancer Treatment: Chemotherapy, radiation therapy, immunotherapy, targeted therapy, and surgical removal of malignant tumours covered up to the full sum insured. Bone marrow transplant covered up to INR 8,00,000.
+
+[CLAUSE_ID: PROC_4.5]
+[CATEGORY: procedures]
+[PLAN: premium]
+4.5 Neurology and Neurosurgery (NEU001): Brain tumour surgery, aneurysm clipping, spinal cord surgery, deep brain stimulation, and all neurological interventions covered up to INR 8,00,000. Rehabilitation post-neuro surgery covered for up to 30 sessions.
+
+[CLAUSE_ID: PROC_4.6]
+[CATEGORY: procedures]
+[PLAN: premium]
+4.6 Organ Transplant: Kidney transplant covered up to INR 7,00,000. Liver transplant covered up to INR 9,00,000. Heart transplant covered up to INR 10,00,000. Donor evaluation expenses covered up to INR 50,000. Immunosuppressant medications post-transplant covered for 12 months.
+
+[CLAUSE_ID: PROC_4.7]
+[CATEGORY: procedures]
+[PLAN: premium]
+4.7 Maternity (MAT001): Normal delivery covered up to INR 80,000. Caesarean section covered up to INR 1,20,000. Complications of pregnancy fully covered. Newborn covered from birth with no additional waiting period. IVF treatment covered up to INR 1,00,000 (maximum 2 cycles) — unique to Premium Plan.
+
+[CLAUSE_ID: PROC_4.8]
+[CATEGORY: procedures]
+[PLAN: premium]
+4.8 Laparoscopic Procedures (LAP001, LAP002): LAP001 covered up to INR 3,00,000. LAP002 covered up to INR 2,50,000. Robot-assisted laparoscopic procedures covered at actuals.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: WAITING_PERIODS]
+[CLAUSE_ID: WAIT_8.0]
+[CATEGORY: waiting_periods]
+[PLAN: premium]
+SECTION 8 — WAITING PERIODS (PREMIUM PLAN)
+
+[CLAUSE_ID: WAIT_8.1]
+[CATEGORY: waiting_periods]
+[PLAN: premium]
+8.1 Initial Waiting Period: 15 days (vs 30 days in Basic Plan). Accidental injuries covered from day one.
+
+[CLAUSE_ID: WAIT_8.2]
+[CATEGORY: waiting_periods]
+[PLAN: premium]
+8.2 PED Waiting Period: 24 months (vs 48 months in Basic Plan). Premium plan halves the PED waiting period, making it significantly more attractive for individuals with pre-existing conditions.
+
+[CLAUSE_ID: WAIT_8.3]
+[CATEGORY: waiting_periods]
+[PLAN: premium]
+8.3 Specific Disease Waiting Period: 12 months (vs 24 months in Basic Plan) for hernia, cataract, kidney stones, and joint disorders. Zero waiting period for joint replacement under Premium Plan.
+
+[CLAUSE_ID: WAIT_8.4]
+[CATEGORY: waiting_periods]
+[PLAN: premium]
+8.4 Maternity Waiting Period: 180 days (6 months) vs 270 days in Basic Plan.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: EXCLUSIONS]
+[CLAUSE_ID: EXC_9.0]
+[CATEGORY: exclusions]
+[PLAN: premium]
+SECTION 9 — EXCLUSIONS (PREMIUM PLAN)
+
+[CLAUSE_ID: EXC_9.1]
+[CATEGORY: exclusions]
+[PLAN: premium]
+9.1 Cosmetic Procedures (COS001): Elective cosmetic procedures excluded. Exception: reconstructive surgery post-accident or post-cancer surgery is fully covered under Clause PROC_4.4.
+
+[CLAUSE_ID: EXC_9.2]
+[CATEGORY: exclusions]
+[PLAN: premium]
+9.2 Dental (DEN001): Routine dental excluded. Dental treatment from accidental injury covered up to INR 25,000 (vs INR 10,000 in Basic Plan).
+
+[CLAUSE_ID: EXC_9.3]
+[CATEGORY: exclusions]
+[PLAN: premium]
+9.3 Experimental Treatments (EXP001): Unapproved treatments excluded. However, compassionate use of unapproved drugs for terminal illness may be considered on case-by-case basis with medical board approval.
+
+[CLAUSE_ID: EXC_9.4]
+[CATEGORY: exclusions]
+[PLAN: premium]
+9.4 Self-inflicted Injuries: Excluded. Psychiatric conditions including depression and anxiety disorder requiring hospitalization are covered under Clause COV_2.6.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: FRAUD_PREVENTION]
+[CLAUSE_ID: FRAUD_11.0]
+[CATEGORY: fraud]
+[PLAN: premium]
+SECTION 11 — FRAUD PREVENTION
+
+[CLAUSE_ID: FRAUD_11.1]
+[CATEGORY: fraud]
+11.1 ML-based Fraud Detection: AutonomousClaim uses machine learning algorithms to detect anomalous claim patterns. Claims flagged by the system undergo enhanced scrutiny including document verification, hospital audit, and patient interview.
+
+[CLAUSE_ID: FRAUD_11.2]
+[CATEGORY: fraud]
+11.2 High Value Claim Scrutiny: All claims above INR 5,00,000 (50% of sum insured) undergo mandatory medical audit before settlement. This does not delay emergency treatment authorization.
+
+[CLAUSE_ID: FRAUD_11.3]
+[CATEGORY: fraud]
+11.3 Network Hospital Audit: Hospitals submitting claims above expected frequency are subject to periodic audit. Bills are verified against standard procedure costs from the Clinical Establishment Act database.
+
+[CLAUSE_ID: FRAUD_11.4]
+[CATEGORY: fraud]
+11.4 Duplicate Detection: Cross-database duplicate claim detection via Insurance Information Bureau. Premium plan members are enrolled in the IIB health claims database automatically.

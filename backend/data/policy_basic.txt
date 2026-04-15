@@ -1,0 +1,348 @@
+AUTONOMOUSCLAIM HEALTH INSURANCE — BASIC PLAN
+Policy Document Version: 2024-BASIC-v3
+Sum Insured: INR 3,00,000
+Plan Code: AC-BASIC-300
+Effective Date: 01-January-2024
+Regulator: Insurance Regulatory and Development Authority of India (IRDAI)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: DEFINITIONS]
+[CLAUSE_ID: DEF_1.0]
+[CATEGORY: definitions]
+SECTION 1 — DEFINITIONS AND INTERPRETATIONS
+
+[CLAUSE_ID: DEF_1.1]
+[CATEGORY: definitions]
+1.1 Insured Person: The individual named in the policy schedule and any dependents specifically added to this policy. Dependents include spouse, children up to age 25 (if unmarried and not earning), and parents.
+
+[CLAUSE_ID: DEF_1.2]
+[CATEGORY: definitions]
+1.2 Sum Insured: The maximum monetary limit of INR 3,00,000 (Three Lakhs) per policy year per insured person for which the insurer is liable. This limit resets at the start of each policy year.
+
+[CLAUSE_ID: DEF_1.3]
+[CATEGORY: definitions]
+1.3 Network Hospital: Any hospital that has a valid agreement with AutonomousClaim Insurance for providing cashless treatment services. A list of network hospitals is available on the insurer's website and is updated quarterly.
+
+[CLAUSE_ID: DEF_1.4]
+[CATEGORY: definitions]
+1.4 Non-Network Hospital: Any hospital not in the insurer's empanelled list. Claims from non-network hospitals are processed as reimbursement claims only.
+
+[CLAUSE_ID: DEF_1.5]
+[CATEGORY: definitions]
+1.5 Pre-existing Disease (PED): Any condition, ailment, injury, or disease that was diagnosed, treated, or existed within 48 months prior to the policy inception date. PED conditions are subject to a waiting period of 48 months from first policy inception.
+
+[CLAUSE_ID: DEF_1.6]
+[CATEGORY: definitions]
+1.6 Day Care Procedure: A medical procedure or surgery that requires hospitalization for less than 24 hours due to technological advances. A list of 143 approved day care procedures is maintained by the insurer.
+
+[CLAUSE_ID: DEF_1.7]
+[CATEGORY: definitions]
+1.7 Critical Illness: A life-threatening condition including but not limited to cancer, heart attack, stroke, kidney failure, and major organ transplant requiring hospitalization.
+
+[CLAUSE_ID: DEF_1.8]
+[CATEGORY: definitions]
+1.8 Cashless Claim: A facility where the insured does not need to pay hospital bills directly; instead, the insurer settles bills directly with the network hospital subject to policy terms.
+
+[CLAUSE_ID: DEF_1.9]
+[CATEGORY: definitions]
+1.9 Reimbursement Claim: A claim where the insured pays hospital bills and subsequently seeks reimbursement from the insurer by submitting original documents.
+
+[CLAUSE_ID: DEF_1.10]
+[CATEGORY: definitions]
+1.10 Policy Year: A period of 12 consecutive months starting from the policy inception date or anniversary date.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: COVERAGE]
+[CLAUSE_ID: COV_2.0]
+[CATEGORY: coverage]
+SECTION 2 — SCOPE OF COVERAGE
+
+[CLAUSE_ID: COV_2.1]
+[CATEGORY: coverage]
+[PLAN: basic]
+2.1 Inpatient Hospitalization: Covered when hospitalization exceeds 24 consecutive hours. All medically necessary inpatient treatment at a registered hospital is covered up to the sum insured of INR 3,00,000 per policy year. Coverage includes room rent, nursing charges, doctor fees, surgical fees, anaesthesia, medicines, and consumables used during hospitalization.
+
+[CLAUSE_ID: COV_2.2]
+[CATEGORY: coverage]
+[PLAN: basic]
+2.2 Room Rent: Standard single room capped at INR 3,000 per day. Shared room or general ward is fully covered. ICU charges covered at INR 6,000 per day. If the insured opts for a room above the eligible limit, proportionate deduction applies to all associated charges.
+
+[CLAUSE_ID: COV_2.3]
+[CATEGORY: coverage]
+[PLAN: basic]
+2.3 Pre-Hospitalization Expenses: Medical expenses incurred up to 30 days before the date of hospitalization for the same illness or injury are covered, subject to the overall sum insured.
+
+[CLAUSE_ID: COV_2.4]
+[CATEGORY: coverage]
+[PLAN: basic]
+2.4 Post-Hospitalization Expenses: Medical expenses incurred up to 60 days after discharge for the same illness or injury are covered, subject to the overall sum insured.
+
+[CLAUSE_ID: COV_2.5]
+[CATEGORY: coverage]
+[PLAN: basic]
+2.5 Day Care Procedures: 143 approved day care procedures are covered even if hospitalization is less than 24 hours. Refer to Schedule D for the complete list of approved day care procedures.
+
+[CLAUSE_ID: COV_2.6]
+[CATEGORY: coverage]
+[PLAN: basic]
+2.6 Ambulance Charges: Emergency ambulance charges covered up to INR 2,000 per hospitalization event. Only ambulances from registered providers are eligible.
+
+[CLAUSE_ID: COV_2.7]
+[CATEGORY: coverage]
+[PLAN: basic]
+2.7 Domiciliary Hospitalization: Medical treatment taken at home for a condition that would normally require hospitalization, covered when hospitalization is not possible due to medical reasons or unavailability of hospital beds. Covered up to 10% of sum insured i.e. INR 30,000.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: SUM_INSURED]
+[CLAUSE_ID: SUM_3.0]
+[CATEGORY: limits]
+SECTION 3 — SUM INSURED AND SUB-LIMITS
+
+[CLAUSE_ID: SUM_3.1]
+[CATEGORY: limits]
+[PLAN: basic]
+3.1 Annual Sum Insured: INR 3,00,000 per insured person per policy year. The sum insured is not cumulative across family members unless a floater plan is purchased.
+
+[CLAUSE_ID: SUM_3.2]
+[CATEGORY: limits]
+[PLAN: basic]
+3.2 No-Claim Bonus: For every claim-free policy year, the sum insured increases by 10%, up to a maximum of 50% of the original sum insured. Maximum sum insured with NCB: INR 4,50,000. The NCB is forfeited if a claim is made in any year.
+
+[CLAUSE_ID: SUM_3.3]
+[CATEGORY: limits]
+[PLAN: basic]
+3.3 Restore Benefit: Once the sum insured is exhausted in a policy year, it is restored once to 100% (INR 3,00,000) for unrelated illnesses only. Restore benefit cannot be used for the same illness that exhausted the original sum insured.
+
+[CLAUSE_ID: SUM_3.4]
+[CATEGORY: limits]
+[PLAN: basic]
+3.4 Room Rent Sub-limit: INR 3,000 per day for single room. Choosing a higher category room results in proportionate deduction across all associated expenses including doctor fees, nursing charges, and surgical fees.
+
+[CLAUSE_ID: SUM_3.5]
+[CATEGORY: limits]
+[PLAN: basic]
+3.5 ICU Sub-limit: INR 6,000 per day. Any amount beyond this limit is borne by the insured.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: PROCEDURES]
+[CLAUSE_ID: PROC_4.0]
+[CATEGORY: procedures]
+SECTION 4 — COVERED SURGICAL AND MEDICAL PROCEDURES
+
+[CLAUSE_ID: PROC_4.1]
+[CATEGORY: procedures]
+[PLAN: basic]
+4.1 General Hospitalization Coverage (GEN001, GEN002): All medically necessary inpatient procedures covered. General surgery including appendectomy, hernia repair, abscess drainage, and other acute surgical interventions are covered up to INR 2,00,000. Procedure code GEN001 covers major general surgery. GEN002 covers minor general procedures.
+
+[CLAUSE_ID: PROC_4.2]
+[CATEGORY: procedures]
+[PLAN: basic]
+4.2 Inpatient Criteria: Minimum 24 hours of continuous hospitalization required. OPD consultations, pharmacy expenses, and outpatient procedures are not covered under this plan. Exceptions apply for approved day care procedures under Clause COV_2.5.
+
+[CLAUSE_ID: PROC_4.3]
+[CATEGORY: procedures]
+[PLAN: basic]
+4.3 Laparoscopic Procedures (LAP001, LAP002): Laparoscopic appendectomy (LAP001) and laparoscopic cholecystectomy (LAP002) are covered under this plan. Maximum covered amount for LAP001 is INR 2,00,000. Maximum for LAP002 is INR 1,80,000. Both procedures require pre-authorization for planned surgeries.
+
+[CLAUSE_ID: PROC_4.4]
+[CATEGORY: procedures]
+[PLAN: basic]
+4.4 Orthopedic Procedures (ORT001): Orthopedic procedures including fracture treatment, plating, and reconstruction are covered up to INR 2,50,000. Joint replacement procedures (ORT002) are covered under the basic plan up to INR 2,00,000 with a 24-month specific disease waiting period from policy inception. Physiotherapy required post-surgery is covered for up to 15 sessions.
+
+[CLAUSE_ID: PROC_4.5]
+[CATEGORY: procedures]
+[PLAN: basic]
+4.5 Implant Coverage: Medical implants required during a covered surgical procedure are covered up to INR 50,000 per hospitalization event. Implants must be approved by CDSCO or equivalent regulatory body. Cosmetic or elective implants are excluded.
+
+[CLAUSE_ID: PROC_4.6]
+[CATEGORY: procedures]
+[PLAN: basic]
+4.6 Urology Procedures (URO001): Kidney stone removal (lithotripsy, ureteroscopy, PCNL), prostate surgery (TURP), and bladder procedures are covered up to INR 1,50,000. Procedure code URO001 covers all standard urology interventions.
+
+[CLAUSE_ID: PROC_4.7]
+[CATEGORY: procedures]
+[PLAN: basic]
+4.7 Maternity Benefits (MAT001): Normal delivery covered up to INR 50,000. Caesarean section covered up to INR 75,000. Maternity benefits are subject to a mandatory waiting period of 270 days (9 months) from policy inception. Newborn baby is covered from birth to 90 days under the mother's policy without additional premium.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: WAITING_PERIODS]
+[CLAUSE_ID: WAIT_8.0]
+[CATEGORY: waiting_periods]
+SECTION 8 — WAITING PERIODS
+
+[CLAUSE_ID: WAIT_8.1]
+[CATEGORY: waiting_periods]
+[PLAN: basic]
+8.1 Initial Waiting Period: 30 days from policy inception date for all non-accidental illnesses. Accidental injuries are covered from day one of policy inception. Emergency hospitalization due to accidents is not subject to waiting periods.
+
+[CLAUSE_ID: WAIT_8.2]
+[CATEGORY: waiting_periods]
+[PLAN: basic]
+8.2 Pre-existing Disease (PED) Waiting Period: 48 months continuous coverage required before pre-existing diseases are covered. PED includes any condition diagnosed, treated, or for which symptoms existed within 48 months before policy start.
+
+[CLAUSE_ID: WAIT_8.3]
+[CATEGORY: waiting_periods]
+[PLAN: basic]
+8.3 Specific Disease Waiting Period: 24 months waiting period applies to: hernia, cataract, benign prostate hypertrophy (BPH), kidney stones, tonsillectomy, joint replacement surgery, sinusitis, piles, fissure, fistula, and ENT disorders. These conditions are not covered in the first 24 months regardless of whether they are pre-existing.
+
+[CLAUSE_ID: WAIT_8.4]
+[CATEGORY: waiting_periods]
+[PLAN: basic]
+8.4 Maternity Waiting Period: 270 days from policy inception as stated in Clause PROC_4.7. This applies to both normal delivery and caesarean section. Complications of pregnancy such as ectopic pregnancy are covered from day 30 of policy inception.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: EXCLUSIONS]
+[CLAUSE_ID: EXC_9.0]
+[CATEGORY: exclusions]
+SECTION 9 — EXCLUSIONS (BASIC PLAN)
+
+[CLAUSE_ID: EXC_9.1]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.1 General Exclusions: The following conditions and treatments are explicitly excluded from coverage under the Basic Plan and will not be covered under any circumstances, including emergency situations, unless explicitly stated otherwise in this document.
+
+[CLAUSE_ID: EXC_9.2]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.2 Cosmetic and Aesthetic Procedures (COS001): All cosmetic, aesthetic, or reconstructive procedures performed for improving appearance are excluded. This includes rhinoplasty (nose job), liposuction, breast augmentation or reduction (unless post-mastectomy reconstruction), facelifts, blepharoplasty, hair transplants, botox injections, dermal fillers, and any procedure classified as elective cosmetic surgery. Exception: reconstructive surgery required after an accident or cancer surgery is covered under Clause COV_2.1.
+
+[CLAUSE_ID: EXC_9.3]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.3 Dental Exclusions (DEN001): Routine dental treatment including tooth extraction, dental fillings, root canal treatment, dental implants, orthodontic braces, dental scaling, and dental prosthetics are excluded. Exception: dental treatment required as a direct result of an accidental injury to natural teeth within 7 days of the accident is covered up to INR 10,000.
+
+[CLAUSE_ID: EXC_9.4]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.4 Vision Exclusions: Spectacles, contact lenses, and refractive error correction including LASIK, LASEK, and PRK are excluded. Treatment of eye diseases requiring hospitalization such as retinal detachment surgery or glaucoma treatment is covered under Clause COV_2.1.
+
+[CLAUSE_ID: EXC_9.5]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.5 Experimental and Investigational Treatments (EXP001): Treatments not approved by ICMR, CDSCO, FDA, or equivalent regulatory body are excluded. This includes experimental drug therapies, unproven surgical techniques, stem cell therapy (except for approved conditions), and clinical trial participation costs.
+
+[CLAUSE_ID: EXC_9.6]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.6 Self-inflicted Injuries: Injuries caused by deliberate self-harm, attempted suicide, or self-medication complications are excluded. Complications arising from substance abuse including alcohol, narcotics, or recreational drugs are excluded.
+
+[CLAUSE_ID: EXC_9.7]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.7 War, Terrorism, and Nuclear Incidents: Injuries or illnesses resulting from war, civil unrest, riots, nuclear incidents, biological warfare, or chemical warfare are excluded.
+
+[CLAUSE_ID: EXC_9.8]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.8 Obesity Treatment: Bariatric surgery and weight loss procedures are excluded unless BMI exceeds 40 with documented comorbidities such as diabetes or hypertension, and is approved by the insurer's medical board.
+
+[CLAUSE_ID: EXC_9.9]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.9 Alternative Medicine: Ayurveda, Homeopathy, Unani, Siddha, and Naturopathy treatments are excluded under the Basic Plan. These are covered only under the AYUSH endorsement available as an add-on.
+
+[CLAUSE_ID: EXC_9.10]
+[CATEGORY: exclusions]
+[PLAN: basic]
+9.10 Infertility and Reproductive Treatments: IVF, IUI, surrogacy, fertility drugs, and assisted reproductive technology are excluded under the Basic Plan.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: CLAIM_PROCESS]
+[CLAUSE_ID: CLAIM_10.0]
+[CATEGORY: claim_process]
+SECTION 10 — CLAIM PROCESS AND DOCUMENTATION
+
+[CLAUSE_ID: CLAIM_10.1]
+[CATEGORY: claim_process]
+10.1 Cashless Claim Process: For planned procedures at network hospitals, pre-authorization must be obtained 72 hours in advance. For emergency hospitalization, pre-authorization must be obtained within 24 hours of admission. Submit pre-authorization request via the insurer's portal or hospital TPA desk.
+
+[CLAUSE_ID: CLAIM_10.2]
+[CATEGORY: claim_process]
+10.2 Reimbursement Claim Process: Submit reimbursement claim within 30 days of discharge. Claims submitted after 30 days may be rejected unless delay is justified with valid reason. Submit via the insurer's online portal or physical submission to nearest branch.
+
+[CLAUSE_ID: CLAIM_10.3]
+[CATEGORY: claim_process]
+10.3 Required Documents for Reimbursement: Original discharge summary, itemized hospital bill with payment receipt, all investigation reports (X-ray, MRI, CT, blood reports), doctor prescriptions, pharmacy bills, claim form duly signed, KYC documents of insured, and cancelled cheque for reimbursement transfer.
+
+[CLAUSE_ID: CLAIM_10.4]
+[CATEGORY: claim_process]
+10.4 Claim Settlement Timeline: Insurer shall settle or reject claims within 30 days of receiving complete documents. For cases requiring investigation, settlement may take up to 45 days. Delayed settlements attract interest at 2% per month above bank rate.
+
+[CLAUSE_ID: CLAIM_10.5]
+[CATEGORY: claim_process]
+10.5 Claim Intimation: Intimate the insurer within 24 hours of emergency hospitalization and 72 hours before planned hospitalization. Failure to intimate may result in claim rejection or reduction of payable amount by 20%.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: FRAUD_PREVENTION]
+[CLAUSE_ID: FRAUD_11.0]
+[CATEGORY: fraud]
+SECTION 11 — FRAUD PREVENTION AND CONSEQUENCES
+
+[CLAUSE_ID: FRAUD_11.1]
+[CATEGORY: fraud]
+11.1 Definition of Fraud: Any deliberate misrepresentation, concealment of material facts, false documentation, or intentional exaggeration of claims constitutes fraud. This includes but is not limited to: submitting false medical records, inflating hospital bills, claiming for treatment not received, and duplicate claim submission.
+
+[CLAUSE_ID: FRAUD_11.2]
+[CATEGORY: fraud]
+11.2 Duplicate Claims: Submitting the same claim to multiple insurance companies without disclosure is prohibited and constitutes fraud. The insurer participates in the Insurance Information Bureau (IIB) network for cross-insurer duplicate claim detection.
+
+[CLAUSE_ID: FRAUD_11.3]
+[CATEGORY: fraud]
+11.3 Inflated Bills: Hospital bills inflated beyond actual treatment costs will be investigated. The insurer reserves the right to pay only the reasonable and customary charges for the procedure based on market rates and geographic norms.
+
+[CLAUSE_ID: FRAUD_11.4]
+[CATEGORY: fraud]
+11.4 High Frequency Claims: Unusually high claim frequency from a single patient or hospital within a short period triggers mandatory fraud investigation. Claims may be held pending investigation without interest liability.
+
+[CLAUSE_ID: FRAUD_11.5]
+[CATEGORY: fraud]
+11.5 Consequences: Fraudulent claims result in immediate policy cancellation without refund of premium, recovery of all amounts paid, reporting to IRDAI and IIB, and potential legal action under IPC sections 420, 468, and 471.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: COPAY_DEDUCTIBLE]
+[CLAUSE_ID: COP_12.0]
+[CATEGORY: copay]
+SECTION 12 — CO-PAYMENT AND DEDUCTIBLE
+
+[CLAUSE_ID: COP_12.1]
+[CATEGORY: copay]
+[PLAN: basic]
+12.1 Co-payment: A mandatory co-payment of 10% applies to all claims under the Basic Plan for insured persons aged above 60 years. For insured persons below 60 years, no co-payment applies. Example: For a claim of INR 1,00,000, the insured aged above 60 pays INR 10,000 and insurer pays INR 90,000.
+
+[CLAUSE_ID: COP_12.2]
+[CATEGORY: copay]
+[PLAN: basic]
+12.2 Non-Network Hospital Deductible: For treatment at non-network hospitals, an additional 20% deductible applies over and above any co-payment. The insurer strongly recommends using network hospitals for cashless treatment.
+
+[CLAUSE_ID: COP_12.3]
+[CATEGORY: copay]
+[PLAN: basic]
+12.3 Room Rent Proportionate Deduction: If the insured opts for a room category above the eligible limit (INR 3,000/day for Basic), all associated charges including doctor fees, surgical fees, ICU charges, and nursing are reduced proportionately. Formula: Eligible Room Rent / Actual Room Rent × Total Bill Amount.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: RENEWAL]
+[CLAUSE_ID: REN_13.0]
+[CATEGORY: renewal]
+SECTION 13 — RENEWAL AND PORTABILITY
+
+[CLAUSE_ID: REN_13.1]
+[CATEGORY: renewal]
+13.1 Renewal: Policy must be renewed before expiry date to maintain continuity of coverage and accumulated no-claim bonus. Grace period of 30 days is allowed for renewal without loss of continuity benefits. Renewal after grace period treats the policy as a fresh policy with all waiting periods restarting.
+
+[CLAUSE_ID: REN_13.2]
+[CATEGORY: renewal]
+13.2 Portability: Insured can port this policy to another IRDAI-registered insurer with continuity of PED waiting period credit, no-claim bonus, and specific disease waiting period credit, provided the porting request is made at least 45 days before renewal date.
+
+[CLAUSE_ID: REN_13.3]
+[CATEGORY: renewal]
+13.3 Premium Revision: Insurer reserves the right to revise premium at renewal based on claims experience, age, and IRDAI guidelines. Premium revision exceeding 15% requires 90-day advance notice.

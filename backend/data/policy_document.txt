@@ -1,0 +1,84 @@
+HEALTH INSURANCE POLICY DOCUMENT
+Policy Version: 2024-MVP
+Insurer: AutonomousClaim Insurance Ltd.
+
+SECTION 1 - DEFINITIONS
+1.1 Insured Person: The policyholder and dependents covered under this policy.
+1.2 Sum Insured: Maximum liability per policy year is INR 5,00,000 (Five Lakhs).
+1.3 Network Hospital: Hospitals empanelled with AutonomousClaim for cashless treatment.
+1.4 Pre-existing Disease (PED): Any condition diagnosed within 48 months before policy inception.
+
+SECTION 2 - COVERAGE
+2.1 Inpatient Hospitalization: Covered when hospitalization exceeds 24 hours.
+2.2 Day Care Procedures: 143 day care procedures covered without 24-hour requirement.
+2.3 Pre-hospitalization: Medical expenses 30 days before admission are covered.
+2.4 Post-hospitalization: Medical expenses 60 days after discharge are covered.
+2.5 Room Rent: Standard room capped at INR 5,000 per day. ICU at INR 10,000 per day.
+2.6 Doctor Fees: Covered as per actual charges subject to sum insured.
+2.7 Medicines and Consumables: Covered as prescribed during hospitalization.
+2.8 Diagnostic Tests: Lab tests, X-rays, MRI, CT scans covered when medically necessary.
+
+SECTION 3 - SUM INSURED LIMITS
+3.1 Annual Sum Insured: INR 5,00,000 per policy year per insured person.
+3.2 No-claim bonus: 10% increase in sum insured for each claim-free year, max 50%.
+3.3 Sub-limits for specific procedures apply as per Schedule of Procedures.
+
+SECTION 4 - COVERED SURGICAL PROCEDURES
+4.1 General Hospitalization Coverage: All medically necessary inpatient procedures covered.
+4.2 Inpatient Criteria: Minimum 24-hour admission required. OPD expenses not covered.
+4.3 Surgical Procedures: All listed surgical procedures covered subject to procedure limits.
+4.4 Orthopedic Procedures: Fracture treatment, joint replacement, reconstruction covered up to INR 4,00,000.
+4.5 Implant Coverage: Medical implants required during surgery covered up to INR 1,00,000.
+4.6 Urology: Kidney stone removal, prostate surgery, bladder procedures covered up to INR 2,00,000.
+
+SECTION 5 - SPECIALTY COVERAGE
+5.1 Cancer Treatment: Chemotherapy, radiation, surgery for cancer covered up to sum insured.
+5.2 Cardiac Procedures: Angiography, angioplasty, bypass surgery, catheterization covered up to INR 4,50,000.
+5.3 Organ Transplant: Kidney, liver, heart transplant covered under special endorsement only.
+5.4 Neuro Procedures: Brain surgery, spinal surgery, neurology interventions covered up to INR 3,50,000.
+
+SECTION 6 - MATERNITY BENEFITS
+6.1 Maternity Benefits: Normal delivery covered up to INR 80,000. Caesarean up to INR 1,20,000.
+6.2 Waiting Period for Maternity: 270 days (9 months) from policy inception.
+6.3 Newborn Coverage: Newborn covered from birth up to 90 days under mother's policy.
+6.4 Complications: Ectopic pregnancy, miscarriage complications covered.
+
+SECTION 7 - UNLISTED PROCEDURES
+7.1 Unlisted Procedures: Procedures not in the Schedule covered at 50% of sum insured pending review.
+7.2 Prior Authorization: Unlisted procedures require pre-authorization from insurer.
+
+SECTION 8 - WAITING PERIODS
+8.1 Initial Waiting Period: 30 days from policy inception for non-accidental claims.
+8.2 Pre-existing Disease Waiting Period: 48 months for PED conditions.
+8.3 Specific Disease Waiting Period: 24 months for hernia, cataract, stones, ENT disorders, joint replacement.
+8.4 Maternity Waiting Period: 270 days as specified in Section 6.2.
+
+SECTION 9 - EXCLUSIONS
+9.1 General Exclusions: The following are not covered under any circumstances:
+9.2 Cosmetic Procedures: Rhinoplasty, liposuction, breast augmentation, facelifts, hair transplant. All elective cosmetic procedures are excluded regardless of medical justification unless required for reconstruction after accident or cancer surgery.
+9.3 Dental Exclusions: Routine dental treatment, tooth extraction, dental fillings, braces, dental implants are excluded. Dental procedures required due to accidental injury to natural teeth are covered.
+9.4 Vision Exclusions: Spectacles, contact lenses, refractive error correction (LASIK) are excluded.
+9.5 Experimental Treatments: Treatments not approved by ICMR, CDSCO, or equivalent regulatory body are excluded.
+9.6 Self-inflicted Injuries: Injuries caused by self-harm, attempted suicide, or substance abuse complications are excluded.
+9.7 War and Terrorism: Injuries resulting from war, civil unrest, nuclear incidents are excluded.
+9.8 Obesity Treatment: Weight loss surgery, bariatric procedures are excluded unless BMI > 40 with comorbidities.
+9.9 Alternative Medicine: Ayurveda, Homeopathy, Unani are excluded unless under AYUSH endorsement.
+
+SECTION 10 - CLAIM PROCESS
+10.1 Cashless Claims: Pre-authorization required for planned procedures 72 hours in advance.
+10.2 Reimbursement Claims: Submit within 30 days of discharge with all original documents.
+10.3 Required Documents: Discharge summary, itemized bill, investigation reports, prescription.
+10.4 Claim Submission: Submit via hospital portal or insurer app with supporting documents.
+
+SECTION 11 - FRAUD PREVENTION
+11.1 Fraud Definition: Any misrepresentation, concealment, or false documentation constitutes fraud.
+11.2 Consequences: Fraudulent claims result in policy cancellation and legal action.
+11.3 Duplicate Claims: Submitting same claim to multiple insurers is prohibited and constitutes fraud.
+11.4 Inflated Bills: Hospital bills inflated beyond actual treatment costs will be investigated and rejected.
+11.5 High-frequency Claims: Unusually high claim frequency triggers mandatory fraud review.
+
+SECTION 12 - POLICY TERMS
+12.1 Policy Year: 12 months from inception date.
+12.2 Renewal: Policy must be renewed before expiry to maintain continuity benefits.
+12.3 Portability: Policy can be ported to another insurer with continuity of waiting periods.
+12.4 Cancellation: Insurer can cancel policy on grounds of fraud or material misrepresentation.

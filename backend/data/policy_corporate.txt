@@ -1,0 +1,146 @@
+AUTONOMOUSCLAIM HEALTH INSURANCE — CORPORATE GROUP PLAN
+Policy Document Version: 2024-CORPORATE-v2
+Sum Insured: INR 5,00,000 per employee
+Plan Code: AC-CORP-500
+Effective Date: 01-January-2024
+Eligible: Employees of empanelled corporate clients and their immediate family
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: DEFINITIONS]
+[CLAUSE_ID: DEF_1.0]
+[CATEGORY: definitions]
+[PLAN: corporate]
+SECTION 1 — DEFINITIONS (CORPORATE PLAN)
+
+[CLAUSE_ID: DEF_1.1]
+[CATEGORY: definitions]
+[PLAN: corporate]
+1.1 Employee: A permanent, full-time employee of the corporate policyholder on the date of hospitalization with a minimum service period of 3 months.
+
+[CLAUSE_ID: DEF_1.2]
+[CATEGORY: definitions]
+[PLAN: corporate]
+1.2 Dependents: Spouse and up to 2 children (below age 25, unmarried). Parents may be added as optional top-up at additional premium.
+
+[CLAUSE_ID: DEF_1.3]
+[CATEGORY: definitions]
+[PLAN: corporate]
+1.3 Sum Insured: INR 5,00,000 per employee on individual basis. Floater option available for family cover at same sum insured.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: COVERAGE]
+[CLAUSE_ID: COV_2.0]
+[CATEGORY: coverage]
+[PLAN: corporate]
+SECTION 2 — COVERAGE (CORPORATE PLAN)
+
+[CLAUSE_ID: COV_2.1]
+[CATEGORY: coverage]
+[PLAN: corporate]
+2.1 Inpatient Hospitalization: All medically necessary inpatient treatment covered up to INR 5,00,000. Room rent covered up to INR 5,000 per day single room, INR 10,000 per day ICU.
+
+[CLAUSE_ID: COV_2.2]
+[CATEGORY: coverage]
+[PLAN: corporate]
+2.2 No Waiting Period: Corporate plan has zero waiting period for all conditions including pre-existing diseases, maternity, and specific diseases. Coverage is effective from day one of employment or group enrollment date.
+
+[CLAUSE_ID: COV_2.3]
+[CATEGORY: coverage]
+[PLAN: corporate]
+2.3 Zero Co-payment: No co-payment for any claim regardless of age, room category, or network status. Corporate plan fully covers all eligible claims.
+
+[CLAUSE_ID: COV_2.4]
+[CATEGORY: coverage]
+[PLAN: corporate]
+2.4 Maternity (MAT001): Normal delivery covered up to INR 80,000. Caesarean covered up to INR 1,00,000. Zero waiting period. Newborn covered from birth for 90 days.
+
+[CLAUSE_ID: COV_2.5]
+[CATEGORY: coverage]
+[PLAN: corporate]
+2.5 Preventive Health Check-up: Annual health check-up covered for all employees. Package includes complete blood count, lipid profile, liver function, kidney function, thyroid, ECG, and physician consultation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: PROCEDURES]
+[CLAUSE_ID: PROC_4.0]
+[CATEGORY: procedures]
+[PLAN: corporate]
+SECTION 4 — PROCEDURES (CORPORATE PLAN)
+
+[CLAUSE_ID: PROC_4.1]
+[CATEGORY: procedures]
+[PLAN: corporate]
+4.1 General Surgery (GEN001, GEN002): Covered up to INR 2,00,000. Includes all acute general surgical procedures.
+
+[CLAUSE_ID: PROC_4.2]
+[CATEGORY: procedures]
+[PLAN: corporate]
+4.2 Cardiac (CAR001): Covered up to INR 4,50,000. Includes angioplasty, CABG, catheterization, and valve repair.
+
+[CLAUSE_ID: PROC_4.3]
+[CATEGORY: procedures]
+[PLAN: corporate]
+4.3 Orthopedic (ORT001, ORT002): ORT001 covered up to INR 3,00,000. ORT002 covered up to INR 3,50,000. Zero waiting period.
+
+[CLAUSE_ID: PROC_4.4]
+[CATEGORY: procedures]
+[PLAN: corporate]
+4.4 Neurology (NEU001): Covered up to INR 3,50,000. Includes brain and spinal surgery.
+
+[CLAUSE_ID: PROC_4.5]
+[CATEGORY: procedures]
+[PLAN: corporate]
+4.5 Laparoscopic (LAP001, LAP002): LAP001 covered up to INR 2,50,000. LAP002 covered up to INR 2,00,000.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: EXCLUSIONS]
+[CLAUSE_ID: EXC_9.0]
+[CATEGORY: exclusions]
+[PLAN: corporate]
+SECTION 9 — EXCLUSIONS (CORPORATE PLAN)
+
+[CLAUSE_ID: EXC_9.1]
+[CATEGORY: exclusions]
+[PLAN: corporate]
+9.1 Cosmetic Procedures (COS001): Excluded. Reconstructive surgery post-accident covered.
+
+[CLAUSE_ID: EXC_9.2]
+[CATEGORY: exclusions]
+[PLAN: corporate]
+9.2 Dental (DEN001): Routine dental excluded. Accidental dental injury covered up to INR 15,000.
+
+[CLAUSE_ID: EXC_9.3]
+[CATEGORY: exclusions]
+[PLAN: corporate]
+9.3 Experimental Treatments (EXP001): Unapproved treatments excluded.
+
+[CLAUSE_ID: EXC_9.4]
+[CATEGORY: exclusions]
+[PLAN: corporate]
+9.4 Retirement: Coverage terminates on last working day of employment. COBRA-style extension available for 3 months post-employment at individual premium rates.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[SECTION: FRAUD_PREVENTION]
+[CLAUSE_ID: FRAUD_11.0]
+[CATEGORY: fraud]
+[PLAN: corporate]
+SECTION 11 — FRAUD PREVENTION (CORPORATE)
+
+[CLAUSE_ID: FRAUD_11.1]
+[CATEGORY: fraud]
+[PLAN: corporate]
+11.1 Corporate Audit Rights: Insurer has the right to audit all claims from a corporate group if fraud rate exceeds 5% of premium. Audit includes hospital visits, patient interviews, and document verification.
+
+[CLAUSE_ID: FRAUD_11.2]
+[CATEGORY: fraud]
+[PLAN: corporate]
+11.2 Employee Termination Claims: Claims submitted after employment termination are rejected unless hospitalization began before the termination date. The insurer verifies employment status with the corporate HR system.
+
+[CLAUSE_ID: FRAUD_11.3]
+[CATEGORY: fraud]
+[PLAN: corporate]
+11.3 Duplicate Submission: Employees cannot claim for the same treatment from both corporate group policy and individual policy simultaneously. Coordination of benefits rules apply.

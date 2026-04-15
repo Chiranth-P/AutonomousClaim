@@ -1,0 +1,105 @@
+{
+  "version": "1.0",
+  "max_sum_insured": 500000,
+  "min_claim_amount": 5000,
+  "room_rent_limit_per_day": 5000,
+  "icu_limit_per_day": 10000,
+  "waiting_period_days": 30,
+  "procedures": {
+    "LAP001": {
+      "name": "Laparoscopic Surgery",
+      "covered": true,
+      "max_amount": 300000,
+      "clauses": ["Clause 4.1 - Hospitalization Coverage", "Clause 4.3 - Surgical Procedures"],
+      "category": "surgery"
+    },
+    "LAP002": {
+      "name": "Laparoscopic Cholecystectomy",
+      "covered": true,
+      "max_amount": 250000,
+      "clauses": ["Clause 4.1 - Hospitalization Coverage", "Clause 4.3 - Surgical Procedures"],
+      "category": "surgery"
+    },
+    "CAR001": {
+      "name": "Cardiac Catheterization",
+      "covered": true,
+      "max_amount": 450000,
+      "clauses": ["Clause 4.1 - Hospitalization Coverage", "Clause 5.2 - Cardiac Procedures"],
+      "category": "cardiac"
+    },
+    "ORT001": {
+      "name": "Orthopedic Reconstruction",
+      "covered": true,
+      "max_amount": 400000,
+      "clauses": ["Clause 4.4 - Orthopedic Procedures", "Clause 4.1 - Hospitalization Coverage"],
+      "category": "orthopedic"
+    },
+    "ORT002": {
+      "name": "Joint Replacement",
+      "covered": true,
+      "max_amount": 480000,
+      "clauses": ["Clause 4.4 - Orthopedic Procedures", "Clause 4.5 - Implant Coverage"],
+      "category": "orthopedic"
+    },
+    "MAT001": {
+      "name": "Maternity - Normal Delivery",
+      "covered": true,
+      "max_amount": 80000,
+      "clauses": ["Clause 6.1 - Maternity Benefits"],
+      "category": "maternity",
+      "waiting_period_days": 270
+    },
+    "NEU001": {
+      "name": "Neurology Procedure",
+      "covered": true,
+      "max_amount": 350000,
+      "clauses": ["Clause 4.1 - Hospitalization Coverage", "Clause 5.4 - Neuro Procedures"],
+      "category": "neurology"
+    },
+    "URO001": {
+      "name": "Urology Procedure",
+      "covered": true,
+      "max_amount": 200000,
+      "clauses": ["Clause 4.1 - Hospitalization Coverage", "Clause 4.6 - Urology"],
+      "category": "urology"
+    },
+    "GEN001": {
+      "name": "General Surgery",
+      "covered": true,
+      "max_amount": 200000,
+      "clauses": ["Clause 4.1 - Hospitalization Coverage"],
+      "category": "general"
+    },
+    "GEN002": {
+      "name": "General Procedure",
+      "covered": true,
+      "max_amount": 150000,
+      "clauses": ["Clause 4.1 - Hospitalization Coverage"],
+      "category": "general"
+    },
+    "COS001": {
+      "name": "Cosmetic Procedure",
+      "covered": false,
+      "max_amount": 0,
+      "clauses": ["Clause 9.1 - Exclusions", "Clause 9.2 - Cosmetic Exclusion"],
+      "category": "excluded",
+      "exclusion_reason": "Cosmetic procedures are explicitly excluded under Clause 9.1. These are elective procedures not related to illness or injury."
+    },
+    "DEN001": {
+      "name": "Dental Procedure",
+      "covered": false,
+      "max_amount": 0,
+      "clauses": ["Clause 9.1 - Exclusions", "Clause 9.3 - Dental Exclusion"],
+      "category": "excluded",
+      "exclusion_reason": "Routine dental procedures are excluded under Clause 9.3. Only dental procedures required due to accidental injury are covered."
+    },
+    "EXP001": {
+      "name": "Experimental Treatment",
+      "covered": false,
+      "max_amount": 0,
+      "clauses": ["Clause 9.1 - Exclusions", "Clause 9.5 - Experimental Exclusion"],
+      "category": "excluded",
+      "exclusion_reason": "Experimental or investigational treatments not approved by medical regulatory bodies are excluded under Clause 9.5."
+    }
+  }
+}
